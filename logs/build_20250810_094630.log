@@ -1,0 +1,8 @@
+2025-08-10 09:46:30,870 [INFO] 🚀 Начало сборки EXE
+2025-08-10 09:46:30,870 [INFO]   Проект: C:\Users\grand\PycharmProjects\PythonProject9
+2025-08-10 09:46:30,870 [INFO]   Скрипт: C:\Users\grand\PycharmProjects\PythonProject9\main.py
+2025-08-10 09:46:30,870 [INFO]   Выходная папка: C:\Users\grand\PycharmProjects\PythonProject9\dist\exe
+2025-08-10 09:46:30,870 [INFO] ✅ Папка сборки создана: C:\Users\grand\PycharmProjects\PythonProject9\dist\exe
+2025-08-10 09:46:30,973 [ERROR] ❌ PyInstaller не найден или ошибка при запуске: C:\Users\grand\PycharmProjects\PythonProject9\.venv\Scripts\python.exe: No module named PyInstaller
+
+2025-08-10 09:46:30,974 [ERROR] ❌ Сборка невозможна: PyInstaller не установлен или недоступен

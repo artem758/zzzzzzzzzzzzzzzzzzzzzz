@@ -1,0 +1,54 @@
+2025-08-09 10:10:59,432 - Main - INFO - Инициализация ядра системы...
+2025-08-09 10:10:59,434 - Main - ERROR - Ошибка загрузки модуля C:\Users\grand\PycharmProjects\PythonProject9\core\ai.py: module 'importlib' has no attribute 'util'
+2025-08-09 10:10:59,434 - Main - ERROR - Ошибка загрузки модуля C:\Users\grand\PycharmProjects\PythonProject9\core\memory.py: module 'importlib' has no attribute 'util'
+2025-08-09 10:10:59,434 - Main - ERROR - Ошибка загрузки модуля C:\Users\grand\PycharmProjects\PythonProject9\core\utils.py: module 'importlib' has no attribute 'util'
+2025-08-09 10:10:59,434 - Main - INFO - Запуск сервисов...
+2025-08-09 10:10:59,434 - Main - ERROR - Ошибка загрузки модуля C:\Users\grand\PycharmProjects\PythonProject9\core\stt.py: module 'importlib' has no attribute 'util'
+2025-08-09 10:10:59,435 - Main - ERROR - Ошибка загрузки модуля C:\Users\grand\PycharmProjects\PythonProject9\core\tts.py: module 'importlib' has no attribute 'util'
+2025-08-09 10:10:59,435 - Main - ERROR - Ошибка загрузки модуля C:\Users\grand\PycharmProjects\PythonProject9\core\vision.py: module 'importlib' has no attribute 'util'
+2025-08-09 10:10:59,435 - Main - ERROR - Ошибка загрузки модуля C:\Users\grand\PycharmProjects\PythonProject9\core\voice.py: module 'importlib' has no attribute 'util'
+2025-08-09 10:10:59,435 - Main - INFO - Запуск графического интерфейса...
+2025-08-09 10:10:59,436 - Main - ERROR - Ошибка загрузки модуля C:\Users\grand\PycharmProjects\PythonProject9\gui\main_ui.py: module 'importlib' has no attribute 'util'
+2025-08-09 10:10:59,436 - Main - ERROR - Не удалось загрузить основной интерфейс!
+2025-08-09 10:10:59,436 - Main - INFO - Завершение работы приложения...
+2025-08-09 10:10:59,436 - Main - INFO - Все сервисы остановлены. Выход.
+2025-08-09 10:12:52,974 - Main - INFO - Инициализация ядра системы...
+2025-08-09 10:12:52,985 - Main - INFO - Модуль ai успешно загружен
+2025-08-09 10:12:53,005 - Main - ERROR - Ошибка загрузки модуля C:\Users\grand\PycharmProjects\PythonProject9\core\memory.py: attempted relative import with no known parent package
+Traceback (most recent call last):
+  File "C:\Users\grand\PycharmProjects\PythonProject9\main.py", line 69, in load_module
+    spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "C:\Users\grand\PycharmProjects\PythonProject9\core\memory.py", line 8, in <module>
+    from .utils import ensure_dir, now_str
+ImportError: attempted relative import with no known parent package
+2025-08-09 10:12:53,018 - Main - INFO - Модуль utils успешно загружен
+2025-08-09 10:12:53,018 - Main - INFO - Запуск сервисов...
+2025-08-09 10:12:53,021 - Main - INFO - Модуль stt успешно загружен
+2025-08-09 10:12:53,024 - Main - INFO - Модуль tts успешно загружен
+2025-08-09 10:12:53,534 - Main - INFO - Модуль vision успешно загружен
+2025-08-09 10:12:53,546 - Main - INFO - Модуль voice успешно загружен
+2025-08-09 10:12:53,547 - Main - INFO - Запуск графического интерфейса...
+2025-08-09 10:12:54,569 - Main - ERROR - Ошибка загрузки модуля C:\Users\grand\PycharmProjects\PythonProject9\gui\main_ui.py: No module named 'pdfplumber'
+Traceback (most recent call last):
+  File "C:\Users\grand\PycharmProjects\PythonProject9\main.py", line 58, in load_module
+    from gui import main_ui
+  File "C:\Users\grand\PycharmProjects\PythonProject9\gui\main_ui.py", line 5, in <module>
+    from screens.chat import ChatScreen
+  File "C:\Users\grand\PycharmProjects\PythonProject9\screens\chat.py", line 3, in <module>
+    from core.pdf import write_chat_pdf
+  File "C:\Users\grand\PycharmProjects\PythonProject9\core\pdf.py", line 9, in <module>
+    import pdfplumber
+ModuleNotFoundError: No module named 'pdfplumber'
+2025-08-09 10:12:54,570 - Main - ERROR - Не удалось загрузить основной интерфейс!
+2025-08-09 10:12:54,570 - Main - INFO - Завершение работы приложения...
+2025-08-09 10:12:54,570 - Main - INFO - Все сервисы остановлены. Выход.
+2025-08-09 10:15:28,374 - Main - INFO - Инициализация ядра системы...
+2025-08-09 10:15:28,390 - Main - INFO - Модуль utils успешно загружен
+2025-08-09 10:15:28,393 - Main - INFO - Модуль ai успешно загружен
+2025-08-09 10:15:28,399 - Main - INFO - Модуль memory успешно загружен
+2025-08-09 10:15:29,678 - Main - INFO - Модуль pdf успешно загружен
+2025-08-09 10:15:29,678 - Main - ERROR - Не удалось инициализировать ядро системы
+2025-08-09 10:15:29,678 - Main - INFO - Завершение работы приложения...
+2025-08-09 10:15:29,678 - Main - INFO - Все сервисы остановлены. Выход.

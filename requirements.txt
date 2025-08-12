@@ -1,0 +1,19 @@
+# requirements.txt
+
+# Основные зависимости
+kivy==2.3.1
+pyttsx3==2.90
+SpeechRecognition==3.10.0
+torch==2.1.0
+ollama==0.1.0
+faster-whisper==0.9.0
+pdfplumber==0.9.0
+fpdf2==2.7.4
+mss==7.0.1
+ultralytics==8.0.205
+requests==2.32.4
+
+# Дополнительные зависимости
+setuptools==68.2.2
+pipwin==0.5.2
+pyaudio==0.2.11

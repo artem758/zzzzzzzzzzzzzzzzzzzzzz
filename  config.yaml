@@ -1,0 +1,12 @@
+app:
+  name: "LV-REX"
+  version: "1.0"
+  trial_days: 1
+  price: 200
+
+models:
+  whisper: "models/faster-whisper-small"
+  yolo: "assets/models/yolov8s.pt"
+
+payment:
+  url: "https://b2b.cbrpay.ru/AS1B006I07V0MFDC9QK9FCQKK9KQPO75"

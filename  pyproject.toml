@@ -1,0 +1,12 @@
+[tool.briefcase]
+project_name = "Elviriks"
+bundle = "ai.elviriks"
+version = "1.0.0"
+url = "https://elviriks.ai"
+license = "Proprietary"
+
+[tool.briefcase.app.elviriks]
+formal_name = "Elviriks LV-REX"
+description = "Оффлайн ИИ-ассистент с голосом и зрением"
+icon = "assets/logo_bco.png"
+splash = "assets/splash.png"
